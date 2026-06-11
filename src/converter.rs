@@ -4,9 +4,10 @@ use serde::{Deserialize, Serialize};
 use base64::{Engine as _, engine::general_purpose};
 use fast_image_resize as fr;
 
-#[derive(Debug, Deserialize, Serialize, Clone, Copy)]
+#[derive(Debug, Deserialize, Serialize, Clone, Copy, Default)]
 #[serde(rename_all = "lowercase")]
 pub enum OutputFormat {
+    #[default]
     Jpeg,
     Png,
     Webp,

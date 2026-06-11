@@ -13,6 +13,7 @@ reqwest = { version = "0.12", features = ["json"] }
 base64 = "0.22"
 anyhow = "1.0"
 tower-http = { version = "0.5", features = ["trace"] }
+tower = { version = "0.4", features = ["util"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 fast_image_resize = "5.1"

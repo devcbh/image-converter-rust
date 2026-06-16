@@ -18,7 +18,7 @@ This project provides a high-performance, low-memory API for converting and resi
 ```bash
 cargo run --release
 ```
-The server will start on `http://0.0.0.0:3000`.
+The server will start on `http://0.0.0.0:8080`.
 
 ## API Usage
 
@@ -26,7 +26,7 @@ See [API.md](API.md) for detailed endpoint specifications.
 
 ### Quick Example (JSON / URL)
 ```bash
-curl -X POST http://localhost:3000/convert \
+curl -X POST http://localhost:8080/convert \
   -H "Content-Type: application/json" \
   -d '{
     "source": { "url": "https://example.com/image.jpg" },
@@ -37,7 +37,7 @@ curl -X POST http://localhost:3000/convert \
 
 ### Quick Example (Multipart / Upload)
 ```bash
-curl -X POST http://localhost:3000/convert \
+curl -X POST http://localhost:8080/convert \
   -F "file=@image.png" \
   -F "width=300" \
   -F "format=jpeg" \
